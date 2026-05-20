@@ -1,0 +1,8 @@
+apps/gateway/node_modules/
+apps/orchestrator/venv/
+apps/orchestrator/__pycache__/
+dist/
+*.log
+.DS_Store
+.env
+node_modules/
